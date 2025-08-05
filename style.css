@@ -1,0 +1,133 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background-image: url(Image/b.jpg);
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+.container {
+  max-width: 500px;
+  margin: auto;
+  background: #ffffff10;
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+h1 {
+  text-align: center;
+  font-size: 1.8rem;
+}
+.subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+}
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+.search-box button {
+  background-color: #ffffff20;
+  border: none;
+  border-radius: 10px;
+  padding: 0 16px;
+  cursor: pointer;
+}
+.search-box button img {
+  width: 18px;
+  height: 18px;
+}
+.weather-card {
+  background: #ffffff20;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.weather-icon img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+.main-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+#temp {
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+#condition {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+.feels-like {
+  font-size: 0.9rem;
+  color: #eee;
+}
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+.details div {
+  background: #ffffff10;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.details img {
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+}
+.forecast h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.forecast ul {
+  list-style: none;
+}
+.forecast li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff10;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.forecast li img {
+  width: 22px;
+  height: 22px;
+}
+@media (max-width: 500px) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+  .search-box {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Forecast</h1>
+    <p class="subtitle">Stay updated with the latest weather conditions</p>
+    
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button onclick="getWeather()">
+        <img src="Image/Search.png" alt="Search" />
+      </button>
+    </div>
+
+    <div class="weather-card">
+      <div class="main-info">
+        <h2 id="cityName">New York</h2>
+        <div class="weather-icon">
+          <img id="icon" src="Image/sun_549571.png" alt="Sunny" />
+        </div>
+        <h3 id="temp">22&deg;</h3>
+        <p id="condition">Sunny</p>
+        <p class="feels-like">Feels like <span id="feelsLike">25&deg;C</span></p>
+      </div>
+
+      <div class="details">
+        <div>
+          <p><img src="Image/wind.png" /> <span id="wind">12</span> km/h</p>
+        </div>
+        <div>
+          <p><img src="Image/humidity_2903592.png" /> <span id="humidity">65</span>%</p>
+        </div>
+        <div>
+          <p><img src="Image/thermometer.png" /> <span id="feels">25</span>&deg;C</p>
+        </div>
+        <div>
+          <p><img src="Image/ultraviolet_3633370.png" /> <span id="uv">6</span> UV</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="forecast">
+      <h2>5-Day Forecast</h2>
+      <ul id="forecastList">
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
